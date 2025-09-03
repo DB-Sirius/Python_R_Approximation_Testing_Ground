@@ -1,0 +1,12 @@
+databases
+__pycache__
+.pytest_cache
+metadata
+queries_save
+results
+logging_output.log
+metadata_test_inferior.csv
+metadata_test.csv
+queries.json
+exploration
+tools
